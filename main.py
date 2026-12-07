@@ -4,6 +4,7 @@ from pr3 import check_password_strength, is_valid_port
 from pr4 import add_task, mark_done
 from pr5 import format_summary
 
+### main.py 에 주석추가
 
 def run_pr1_demo() -> None:
     print("[PR 1] 나눗셈 및 평균")
