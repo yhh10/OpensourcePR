@@ -18,27 +18,40 @@ GitHub 협업 워크플로우(**Fork → Clone → Branch → Commit → Push �
 
 ## 🚀 PR 실습 순서
 
-### 1. 우측 상단의 **Fork** 버튼을 눌러 본인 계정으로 저장소를 복제합니다.
+### 1. github에서 ISSUE를 생성합니다. (Github웹 -> Issue 탭 -> New Issue)
+    - Title :
+    - Description
+    - 생성된 이슈 번호 : (ex) #1
+
+    생성된 이슈 번호를 확인합니다.
 
 
-### 2. 복제한 본인 저장소를 로컬로 **Clone** 합니다.
-   ```bash
-   git clone [https://github.com/](https://github.com/)<본인_아이디>/<저장소_이름>.git
+### 2. 우측 상단의 **Fork** 버튼을 눌러 본인 계정으로 저장소를 복제합니다.
+![]
+
+
+### 3. 복제한 본인 저장소를 로컬로 **Clone** 합니다.
+```bash
+   git clone https://github.com/<본인_아이디>/<저장소_이름>.git
    cd <저장소_이름>
-   ```
+```
 
 
-### 3. 작업용 브랜치를 만들고 이동합니다.
-    ```bash
+### 4. 작업용 브랜치를 만들고 이동합니다.
+```bash
     git checkout -b fix/.. 
     git checkout -b feat/..
     git checkout -b docs/.. 
-    ```
+```
 
 
-### 4. 아무 파일의 내용을 수정한 뒤 commit 및 push 합니다.
-    ```bash
+### 5. 아무 파일의 내용을 수정한 뒤 commit 및 push 합니다.
+```bash
     git add .
     git commit -m ""
     git push origin {branch_name}
-    ```
+```
+
+### 6. github 에서 Compare & pull reqeust 를 합니다.
+    PR의 본문에 Close #IssueNum 을 입력합니다.
+    IssueNum은 Issue 생성 시, 확인한 번호입니다.
